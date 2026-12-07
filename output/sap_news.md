@@ -1,24 +1,24 @@
-# SAPニュースまとめ（2026-12-05分 / JST基準）
+# SAPニュースまとめ（2026-12-06分 / JST基準）
 
 - 抽出件数: 3件
 
-## 1. Spar writes off R127 million in software, including Spar2U delivery app - Bandwidth Blog
+## 1. Z世代はAIで買い物をするが、45%はAIの使い方が悪いブランドを見限る - Pasquale Pillitteri
 
-- 公開日時: 2026-12-05 22:10:22 JST
-- 媒体: Bandwidth Blog
-- URL: https://news.google.com/rss/articles/CBMibEFVX3lxTFBQLTdMNlZJMHRTUk5TNFRjUVI5LXVfTVZKM1ZWc3Y0SHItUTRLVDlFQnFrQWRuSkNkc3Q0Z2RQWlhCRGNsRHBhNm1RZkZxWi1qdTd0WHJfV1UxUlJXVE1CdUxIOEE5LWVoUFpHRQ?oc=5
+- 公開日時: 2026-12-06 08:11:04 JST
+- 媒体: Pasquale Pillitteri
+- URL: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ2N4Z2tpV0kwUFNGMXJOcWNhb0w0bUpNZ3N5cFMtSVAxODB6cXNYT2lvdTN0MDM3OW82YmxaSHpBeUZDSHR4TW82dEItdzk2ckdoZThPblZrc0t0SldfWlhJRWpEdXZSV3ltZ05Vd1pQLXpaNGRKdUpjT2VPTGJ6X3J6QWtIYzdzVVpv?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 2. SAP S/4HANA移行の「落とし穴」2026 - 日経クロステック
+## 2. SAP S/4HANA Cloud導入支援の2モデルを提供開始 - 時事ドットコム
 
-- 公開日時: 2026-12-05 04:50:54 JST
+- 公開日時: 2026-12-06 07:10:00 JST
+- 媒体: 時事ドットコム
+- URL: https://news.google.com/rss/articles/CBMia0FVX3lxTE13d2VwcXV2VktJWEg4aDVXd0RvN0YxN21MblZrME9SbGNjODhnT0FnbnJIUGVyaVQyR3JDWUFRYy05dW1sOGRDY0c3d05MT0V4c0hHQWwwamx5QTJJaUtWalZFZmhacURVZW84?oc=5
+- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+
+## 3. SAP S/4HANA移行の「落とし穴」2026 - 日経クロステック
+
+- 公開日時: 2026-12-06 06:16:41 JST
 - 媒体: 日経クロステック
 - URL: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YN2s3SDF0aG8xRlZsaWs4MndzOW83U0tBOEVzRGR1WTRfQ014eENFWVdDQ1FiZVRIeEJwM2x0UnpLV202ZTNZcjRwaFhMU0xmQUxWd2FJU2l4YS1FS21z?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 3. SAP Reportedly Preparing to Cut at Least 10,000 Positions - ERP Today
-
-- 公開日時: 2026-12-05 02:40:35 JST
-- 媒体: ERP Today
-- URL: https://news.google.com/rss/articles/CBMigAFBVV95cUxOLXNUTFRDVjFWTUkwYjllWnpxN2ZRNFpFRUJWZ2NSbU1xSFM1ZlhGYmtMcTRIb1ZCcjZoV1NudzJlTnRaUFRXcEE2X0hkOW5ERXRwbEpDVEFwS2M4RXJvLWVXTEFERDVZOU4yUUZHYWpkRnlYTlhDc3NXMjFDVXp5NA?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
