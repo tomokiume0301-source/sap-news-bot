@@ -1,276 +1,185 @@
-# SAPニュースまとめ（2026-12-22分 / JST基準）
+# SAPニュースまとめ（2026-12-23分 / JST基準）
 
-- 抽出件数: 39件
+- 抽出件数: 26件
 
-## 1. SAP in talks to acquire AI planning startup Pigment - The Economic Times
+## 1. SAP Moves To Acquire AI Startup Pigment For Reported $3 Billion As Software Industry Faces AI Disruption - News18
 
-- 公開日時: 2026-12-22 23:39:56 JST
-- 媒体: The Economic Times
-- URL: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUUdSY2l1RkVuZm1RU3RYdE9xS2lEQzI3X2VIb2RZdndteTRjLUVVTUh2OGdCbmhZMDdIcmRQYUp6VTRVUXJ3MUVfSHBKSnNnNUtidFVTTF9GQjdrWXZLY0RRVEpCREhNdmdHWkhIMDBaSGo4ZTc1NC0wM3IwSkFTZXJWa3RGMFZLNlpDWDA4aFd3eURRYTdfd0wxdkJ6R0xoQ0V2NmtkZ1pHOG5nZHRROFNsMzZkQlVMSXl30gHAAUFVX3lxTE5vRDJZMk12Mm5JVDNRMUNYSHZxUlg4a0c5Z2w1Q3NIcl9JZVlWTjdWUTR3Ny00QjUzaHdWTS1taDAxMlZvUXVnS0N0VlczaXJQcTlnSHVGbi1TY1lKcGo0bnNzS0xpdnRpbDlVbDM1SnNEVV91QVBXUVUyeHJLeUFvV25kekczYm5LV0xDcGxZUnhmenJQZGdsUXg4RnowSDRabV8tNkgwdzhJQWw0eFdrLTI3dXByZjA1RnlWSjFiWg?oc=5
+- 公開日時: 2026-12-23 22:37:51 JST
+- 媒体: News18
+- URL: https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbThQSXhGVklDenZRQ25tQ1RxcEEyakdKOXBTajZud2hHWkx3QS1RNFZRTkdXeWEyNTdPREFXbzk5RFpmbk1lM211dXRUaE4tQVhkdjVBeHpKazBGcGt6T3NfWTNmQVFHcERtMmpKZlVPamNlX2d2NFJ5V0xaT2RnV2E0VzcybERuWHRPLXBRUkIzLU5ucWNHTE5tMUhNd2VIeUlSNDkzVWJJdk4wZFJOazRqeEVoOVQtaG9sN0laVlB5X3lNQlVsRHF2Mk1SZXdIbTB4azd1Vk1vSFVOMHfSAeMBQVVfeXFMTU13ZDVMV1hFMFJIQkJBYURJcTg2VUk2VG95eHRNVjdndnY3QTY4dUszUUs2WEdSRUlzSTdIZG81OVNYSFh5VEdQckZHdnpDN0lWNFFUWkNGcWdaeFpjbU90OUpRbzFtLTFPWkVfYUVLZTRwZ3BJRnFONjBvNVQwZkFrNHBNZzhEWHJUcHdaejdPQkZJR1Uwb0V6Z01HTVI0VXpXamNSSHJLQzN5S1lhcTQ4Q3JKa2g2dWw1b1RSc0dBbXk1Z2oyNmFZTXg0NG5JeHpmS1dLd3NTRXVFUlp6RmFVU0E?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 2. SAP Pigment acquisition: what changes for food suppliers? - Grocery Trade News
+## 2. SAP plans Pigment acquisition to strengthen AI capabilities - ITWeb
 
-- 公開日時: 2026-12-22 23:04:56 JST
-- 媒体: Grocery Trade News
-- URL: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZbDhTbTFobHpsVWt0b2RCNkdueGlGUk8tYjhVTnFnZ1VQNmU4cVA1UElscXlTWDdsMzBZblpiNlJmbWFpRXk4bWhTOEpGcDlpSEQ1S1NYWnFObll4SUhhSGtWSjg4VEZY?oc=5
+- 公開日時: 2026-12-23 20:33:00 JST
+- 媒体: ITWeb
+- URL: https://news.google.com/rss/articles/CBMirAFBVV95cUxNOHA1MUJmcXZnTEhOSXBiTUVUTHFneURFQjdTMmNfbmxab1F4UHVxRlpGLTFocDFUMzRBVXNmTDk0RkQ0Z1d4dG1TVklMWHZnb1hRUTV6blY4dVAyS21zcXlyTlZVVEhkRWZzejVDYnpUQWZSdG1NVjJUR2JTdGZmSTFBbFNtRWFSV2xPUlNtdzBTeUhUQS1BeUtmeU9mSms1eWFVRmR0QThzcXBX?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 3. SAP in exclusive talks to buy French AI planning startup Pigment, valued at $2.3B in October - Tech Funding News
+## 3. 「経費精算をなくす」に挑む 石垣、SAP Concur導入でROI158％を実現 ｜ 日本経済新聞 電子版特集（PR） - ps.nikkei.com
 
-- 公開日時: 2026-12-22 22:24:45 JST
-- 媒体: Tech Funding News
-- URL: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXhyN3ZYRXRmbjVJQ242WVdEUkxRNmF3WUFEQXFDVTVpMDFnRFZ1SkF5Rzd3eHRvNmgtakZ4c3AzSXpIdjN4V3dSUHZtVkN1REs0dF9WeXNPNVVtVjNTeGF3Y2xuRGl0SVF1aHhoa1dJd3ViazNsenpxNmVlQ3BjSlBwQzk2dHdQMFJDUEFFbG1Fa25MTkRsbkFiQXJuTmpWNklyUHg3N1loMmFyN3RqZDZucFIxa2tDU0Fj?oc=5
+- 公開日時: 2026-12-23 18:34:46 JST
+- 媒体: ps.nikkei.com
+- URL: https://news.google.com/rss/articles/CBMiSEFVX3lxTE92SnZ5b1Bfd1NnVGpjXzVjLUlIVURiRlppOFR3dUJ4VjB2V2tkSU9qUUVlNHZVQ3QyYkg3MEhINFFnU0RiU2RuNg?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 4. SAP enters exclusive talks to acquire Pigment - grafa.com
+## 4. SAP Looks To Buy French AI Start-Up Pigment - Silicon UK
 
-- 公開日時: 2026-12-22 22:24:00 JST
-- 媒体: grafa.com
-- URL: https://news.google.com/rss/articles/CBMilgFBVV95cUxNNzczSTh4QW9FamZUNHlrbG9ZOEVjUVR2SEpvaVVLWVdVLUw5bU94ZW1kVjdWOFBZM2VZNDNwbmdaQ0c0S055R3RKX0I5VU1tMTBvR2hGVk1xUVpLTi1XVTluUHl6OV9xcEdNV0VYSHlaUDI2NlF2OUxHY084M015eTRQbHp6TzdOaV90WXRDYjY1VnEyeFE?oc=5
+- 公開日時: 2026-12-23 18:00:15 JST
+- 媒体: Silicon UK
+- URL: https://news.google.com/rss/articles/CBMidEFVX3lxTE03bm5acm5Jd1pLMjhHVzRJTXo0NWp2LTFrUTNHenVQOVFMY1BfanpERVQ3TzlsMjJLcnV1b1ItcElURU43RmZHUE04eTFVcXhzaWgtczg4T2RKQ2pFNml4YkpTS3JCdTNRaEdVOFpFZWJzVC1w?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 5. SAP Stock Ticks Up as Software Giant Enters Exclusive Talks for AI Excel Rival Pigment - TipRanks
+## 5. SAP enters exclusive talks to buy Pigment in a deal reported at $3 billion - Startup Fortune
 
-- 公開日時: 2026-12-22 21:58:39 JST
-- 媒体: TipRanks
-- URL: https://news.google.com/rss/articles/CBMitwFBVV95cUxOaTd5SFFNaUttMlJjTGFqY0Y3cXgzdWhBY3l6WnhxTUxTU3JLSXhjWnFKMDNpRU5IYXlIdzVqNlZINWZmTy1hSXJNMllUYjJrUG1PY1lYQnNNc3J6am84LTluLTkwTlhfNFZIYTR1V0VvNDNhTHdUS2VXQ1c4WGhEUWt2T1I1ZVNmckUyWHJGZHZTU0xwdFgxVTJjUllKUVlxeXg5aF9pOUFuTFdZWS1hZGZwcms1UmM?oc=5
+- 公開日時: 2026-12-23 17:18:18 JST
+- 媒体: Startup Fortune
+- URL: https://news.google.com/rss/articles/CBMiowFBVV95cUxPX01ZNTFGeEl2NktQcUMtVU5ZaWc1dU90UFlqQUZmQTJrNTZ4UVhZNFkzdU1oSFNrTkRxM0dHRkZvYnE0M3lhSGt0QU1QTlBvOUx6X2xXWXRUMjFQUVNmR2Foc1hRRlc4VmhsWG5tWkRPYzZXcmVMbnlRVjBqNUlIM0xpRUhXa3VoRV94UDllWF80eGZkci1hX0ltWGhiN2xIX2ZV?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 6. SAP Moves to Buy Paris AI Start-Up Pigment for $3 Billion - www.trendingtopics.eu
+## 6. SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018 - Analytics India Magazine
 
-- 公開日時: 2026-12-22 21:22:18 JST
-- 媒体: www.trendingtopics.eu
-- URL: https://news.google.com/rss/articles/CBMibEFVX3lxTE9mNzlyc3otc09iLTVFUEJwZ3E1M1lTTW0wSm5ScE03Wk9xampod3VjLXBMMzc0TVpJWkdjV2pnT1VLb2VYSEV0MVEyM0dYUFBiOHgwejhCbW1KN2R6bzdHVENPMUJBXzJlbW1meg?oc=5
+- 公開日時: 2026-12-23 17:04:13 JST
+- 媒体: Analytics India Magazine
+- URL: https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmE1STg5Wl93S25WQ2xncGNOdFRRMnpKZmY1Q0QtOGNTVnNSc2xoRkNxY1MwVUczc0xJS3ZZdHFaRkVMVHVMblpDWjNjOGYtbDJoWEtOcS1jUlhaalpJRWJtWmtVZlhhS2ZLZ0pSbTd3ZnRqWkJQRng5X1l4NlBXMmxyREdvMXo1ck5FMl9CY29fWWhTcm9pVjBTSlRzMDZHQ09KWHBQY0Y5bDBnNUJuOQ?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 7. SAP in Exclusive Talks to Buy French Excel Challenger Pigment - Bloomberg.com
+## 7. SAP Moves to Acquire AI Planning Startup Pigment to Accelerate Enterprise AI Strategy. - CXO Digitalpulse
 
-- 公開日時: 2026-12-22 21:16:00 JST
-- 媒体: Bloomberg.com
-- URL: https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXRFYnlpUzdVN1pqTi1mQXY5WDg2cG11OHdFemZtbG16UVhJQjluZUxGQWx1RzJWdEJBS1kxRURuTThLbGN2dGVaQXJOa0VNQk1WdkhRNFh4T2FqOV8ydy02MGxZS1lYbXJKTWczNzhFdzNYbTUtcTNqZnY4TGF4WllGWVJoVFg3WUprMXBfN292SGRWNmtXUnlMOU1GY0hlNUlhNERLMnF4NWJ6THBKQ3B3?oc=5
+- 公開日時: 2026-12-23 16:54:35 JST
+- 媒体: CXO Digitalpulse
+- URL: https://news.google.com/rss/articles/CBMiugFBVV95cUxOUTBOOFJCUjktbWdSeDVKY3JmN1pHUzI4WU5xSUxCZ0dEYUVhcjkwQjEyTHJHLUZQYmRjak5DWTJJNnlXZEJYYmtLUlpMbmRuYVhsSFh6MTc3UV9DODZBYUpON1NRZkE1alhBcXJDQzB0al9iVzc1aTNZakh5RzJ2SlFsRVp3T3J6aGd0S2xuT3I4dVZMYkVBcmZELV9NN0Y1VlhHN2J0ejBDZ2xHUmdwZXNoeFlLWWlGaXc?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 8. SAP looks to acquire French AI scaleup Pigment following its €233 million Series E - EU-Startups
+## 8. Vishal Sikka’s career path: From Stanford to leading SAP and Infosys - FlipItMoney
 
-- 公開日時: 2026-12-22 21:09:29 JST
-- 媒体: EU-Startups
-- URL: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVkybkxVMG5zT0FqcmxXUy1kN3JhTnFuaXRqRFozN2tQR2M2enp6a2FzSm1sZGkzWllJWlRtV0VnZ0tWcnlVMGx6SmxYLTdIMTg1dFBMbHJwTEkwUTlTaDUzLVJhdzhWbllQRVgyMl9RQWxmRm9PWHk4QlhwdmM2eTJyNlo3VmpLb0I5Rnc2Z1NFaDdlc05ldDBZX2pXX1FIM1IwLWFQM0xBc1Zpbm1JZ2ZwdUk0VkplMU5v?oc=5
+- 公開日時: 2026-12-23 14:51:28 JST
+- 媒体: FlipItMoney
+- URL: https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0sxNTFRT3pWdmZVcFNkOFhSQ2l2MFBjcXVFOVVqMzZlcDFRVXZlZ2w0Znh3X2kwcFpaVUpJMmpLVmhSc2Z3M1BXV0NkQ1lmSUZueFpyUnJrMVZ5VEhSSVNxUjhWY0h6cHh0UkM1VWtnckZrTUs4ZjZJdklwU1czQTZKSUtqQTQ5OVNwb0hUZmhDQTI4RTl6Uw?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 9. SAP Eyes Pigment Acquisition to Further Agentic AI Goals - PYMNTS.com
+## 9. SAP opens talks to buy French AI company Pigment in potential €3 billion deal - PRESS Insider
 
-- 公開日時: 2026-12-22 20:57:34 JST
-- 媒体: PYMNTS.com
-- URL: https://news.google.com/rss/articles/CBMiogFBVV95cUxQT2NmWVp1amNCbExMUHZ2QmpQaEg3M0wxWWI5WjdWRzdQUnNPdjFTY2lOZmZldng1Ylh4M3V3WWZfVlYwZXlZbENCWDhON0Z6MGpvTkZGUERjVjRzTDBpY3BUOEVzTTUwaHRBdGlfVXAySXNiTDVjZ1k4WEo0NkRXNnc0RnBfVjRHSEh2bTdHbXBlRy1IMDRvRFNtRzZHNFhYRUE?oc=5
+- 公開日時: 2026-12-23 14:35:00 JST
+- 媒体: PRESS Insider
+- URL: https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSmZ6VEgyVVRCZWczV2UtbmpVSktwdXFWQ3B6bWZsNUpRZ1I2eHg0Zm94VFk1OWZ2TVJZNktoTTktWHdrblp3MFh3Z1VDYVF0YWF3UGgyekxsLTdJcXlXM2dTSHZmaGJNMDJfaXZ3eFZ4MGxN?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 10. SAP、AIネイティブの企業計画基盤ピグメント買収へ独占交渉 2027年上期完了の見込み - ビジネス+IT
+## 10. Why is SAP betting $3 billion on Pigment? How the deal could transform business planning and decision-making - Livemint
 
-- 公開日時: 2026-12-22 20:45:00 JST
-- 媒体: ビジネス+IT
-- URL: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvUTVsQVE4Ylg5MVBuNXdWbk9NZ3pYT0R4ZzNyZmMzNXNFRXpPZWtsaUdOT0hINlZnMGZzbnNSdmJuZHdjMWNzRmFWajdFRFBwNkEw?oc=5
+- 公開日時: 2026-12-23 12:56:08 JST
+- 媒体: Livemint
+- URL: https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYl83czR6Q2VlZm5CTGdxOU1HNG1WNzlGekdtSjRjXzN3QzU1TGdFOXdjQXVvaEp5dHJmZnZqSFI3aDVPOXFlaFJSS2xUblR2VVNOOEl5MzF3TFlQNjNHYmUwd2Z2TS13NkpXQUpKd3pXY0xCajgwQ2k5X0FKX1FtZkRONzVISWVsQ1gxV0dXdkZNazRWYWV3N29XeWJvV210QzRUcXpPa2NHRWNHUDNCSHJlb1AtZ3JvM1V2Z3UzeWRxZk94MW96ZkllZkFxS0ZXUjFZcFlFNW9GUllJWUdQVVhlVk8zUVo0RHI0MUpfM2pibUxWN21fUtIB_gFBVV95cUxPX0dMa2NGR1lqaGVJekZhMWlWTU43UXJSS1JKWXhsT2c1aW5sQ3RKNWprbzhlbEhTT1ZhbjAya1EwQVBjdHlDZ0ZBZjdPM2VCVy1WbFlhZ2pyb1Jwb3VnbFZsbnJzN3FCZThvb1hpQnItNFphdGlraVc0eWptbHVVazRyNG9yZ1JqSTk4eFNGem5fSU1OX0x2VXVpMk1JRHJiX0VNS1FsUmFEbEJHSmNvSEZwTmdidGRyb0FjZ3NSaEVWdzc3dGctOXZhMXhlRThUM1VtaHpOVU9wTlhOSFlQRE5QMlhIYU9hMF84aG5JQlk2Uy1FUW95bHdBeWdEdw?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 11. SAP targets French AI start-up in biggest deal for 8 years - Financial Times
+## 11. 独SAP、仏新興ピグメント買収で合意＝推定4850億円―米報道(時事通信) - Yahoo!ファイナンス
 
-- 公開日時: 2026-12-22 20:26:30 JST
-- 媒体: Financial Times
-- URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVV4d2NfelY0SWlTaXRlYzgteTgxaFVVRXBCTjh2V0tSMVctZHZxUGhFSnNXSTZnUzF6dXJQcUtDb29XUlJLUFRYOEtJQWR3R0FjRmFybTFkQkNMUlJKbUo3QTVFdmw1V053d1FLV0Y2TGdaU0s2MnI5LVk0WGxJZDc1Q2I?oc=5
+- 公開日時: 2026-12-23 12:50:16 JST
+- 媒体: Yahoo!ファイナンス
+- URL: https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVJLaFU1dWU1em1SSlFtWnktc01aMzczek1sYjhaR1lkWUdQQVRuSnNaN04tTHlnUXJJYURuUWcwRFZleTlZR19iU1c2VUg3bFNYaTd3OWJuZ0VTNFBSM0pCSW9Db09zQzVHT29WSmlpanExdkdFUVZSTXBNOGVKZGQtei1Mb00?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 12. SAP in talks to buy AI planning platform Pigment - Yahoo Finance
+## 12. SAP (SAP) Nears $3B Pigment Deal to Expand AI Planning - GuruFocus
 
-- 公開日時: 2026-12-22 20:03:29 JST
-- 媒体: Yahoo Finance
-- URL: https://news.google.com/rss/articles/CBMikwFBVV95cUxNQjVUaGVuRlhIc1dzT2NJUE9UOGliTXVmQzYzWl9TMTR4T05IWWgwMkUxaDBVMC1aWTMxSXdUaVBpWkpmVFl2RnA3SUhMOW5WVXY2TnFvWjhaSnpjSVVhZzlxNFpYRE52a29HSDBDYVkwY2ttSGpJTEpmOUdjZTZpMVkza1FnMmwzbzc4dHUzNkZ4d3c?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 13. SAP (NYSE: SAP) Seeks to Acquire AI Planning Firm Pigment - GuruFocus
-
-- 公開日時: 2026-12-22 19:35:00 JST
+- 公開日時: 2026-12-23 12:18:58 JST
 - 媒体: GuruFocus
-- URL: https://news.google.com/rss/articles/CBMimAFBVV95cUxOS1A4U0t5SUx4bDdIam1yN0o5YWRKMGZ4aEtOZXBrbGtBOHVhZC1RRk42VUFZRFRpb01rZ0RCckFIY1o0b1ptYTRBRW12aGRucjNnbFZZY2lkMkhsYl9OellFRU9yb2tFdUtuNFFqc0ZLNW5LbWNNbzVZUTQ3RF9ad2VSWmJReGJMZnlpZndGZTVYV0xFMmF0dQ?oc=5
+- URL: https://news.google.com/rss/articles/CBMilAFBVV95cUxPY3BWcXVLdVlQajB3clVFbjFTYXZMYk40MTNRem9EVWQzQVBDVm56YW93SVZ3U0JFdDl0MktoX1hnZkxfclFHU1B1cUk4TjFEWGhBWEhsRkdWT2Y3QUhIMWpyUnE1eS0yYTVDOE95WmtaV1RReXZadUpnTXY3WDNXdkswYkkyYWh6WkRLQzVmdnZqSkRF?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 14. SAP enters exclusive talks to acquire French enterprise planning company Pigment - Tech.eu
+## 13. As investors worry about AI displacing legacy software companies; Europe's biggest software company SAP t - The Times of India
 
-- 公開日時: 2026-12-22 18:55:20 JST
-- 媒体: Tech.eu
-- URL: https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEdRX1FhendHdzJ0RTdJU2RXZkQtWHA4SXlwMG5aRTJBYXQxTUxyWEFsb3dvSnpVVVJFNzRMNFlfMklHMEplN2hoMDdKOFd6VnppaVZWc1dOOG96Y0xaYzFaS2NybFF3b3dFckJrOG00NGRrVFBlYjh4MlBnWXVKYk8xbVRiODFFc3p3NjRaVGtfcXRpZFVvN1JENzhLcXRHeDUzOXF2V0pOQTZW?oc=5
+- 公開日時: 2026-12-23 11:25:00 JST
+- 媒体: The Times of India
+- URL: https://news.google.com/rss/articles/CBMizwJBVV95cUxNQzcyN3daY2p5d0RjRmM2LXlQYlNpc3EySXJTbmxPcXM2Y0JDN28zMzhQNnBudDVueUYzbXJFNHF5RzJvNV94bC1BOHYtNVBaWDAtWHdLcElhV3U5N2t2YWJXa2N4TkhhdWRINEZGUE5wajN1cnpvcEpOUWs5Tm10Q0JZMENDcmRibGVGXzZ6RU5GOE9naGtGMWtqSHFwamtuc2hrQjVzenBTTEVfdUptYW1vNjdpMXBFRmtST2JCM2ltNzJfcXFzRUY3Z2o4M1ZKeWVpVUFVTG9TckZscUFtaXIwOXZIOVJrM3dGU0hTdmNrWWNWeTVTVU40b2pzb1Noek1VRTNEQVVGekVSMmd0NUhuc2dqN2pIZXRscDJfdnhpR2EyeEpDVm9Fb0Z2VFZfLXFpTnZPTGlOSTFsR3ZQNGJscGxQdmpzMi1zVEVyMNIB1AJBVV95cUxNMExjQzdFZXRhVHBSSE1RWFl5b0k4akF1VWtlYmUwSUlXWnZrOTNxX0tMSldTUjFLcHQ1c1RoZFR6ZVJoa29rVmtWWEZRU2g5bzRBMk02SzdGR3E3NmlMOW9FUXhvc0s3eEhyWnRyVkpHODZ0TTFGdC1sMS1mcEZCeFV4UUdFTGV5dl9meUQ5VzUyM200ekd6LXdxRUJMT0NRa1M2cWV1cGpZSGxyNDZOQWJiV3hVZmZVOGdHc3FpVlJwMWx1TVc5V25tNWxWRW94RjRxZ0Z6Q1A2N0lhNndBVlZqVFZPa3RVcW1DRC1VMGlYOW11ZElPdUNrSFBTMEI0UmhzYkJjNDB0b2kzOW9mSE4yYjBzNG5JcTNuaFFpUjJDdzlUZW9SRFpBalFfRERwUHZCbWttSHRpajZaZ2lCLThIa0ZlLWRWb3dfekFPMlhvRFZt?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 15. Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup - WSJ
+## 14. SAP enters exclusive talks to buy Pigment planning software - CFOtech Australia
 
-- 公開日時: 2026-12-22 18:54:00 JST
-- 媒体: WSJ
-- URL: https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhIQ2ZxYnBHWEVHRHU5RmRsNmZHOVk2WEtsQTVKUVR6ZDhDOWw1UzM5VTVlU1QwT2k5VHp6YWRUSkRiaVpUUjhneDhFMkFERHQtZWgxZEdLdlQxR0JpY2lQWlJNc0dJazU0QmJJaEpBNllQVzFRaGZ1S2RTRFRmbUVNdGhqWjBMNS1LR0s2VDFFU1FGSHBnTnFFb2Z0UHRRZWVfdk44OXAzTkN6cGE2aXBn?oc=5
+- 公開日時: 2026-12-23 10:12:00 JST
+- 媒体: CFOtech Australia
+- URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxORHQyQXlHZDdRdHVyNHY0d0hwNEttSmwtaTN3MUFqay1IaEwwZVEtemNRbWhHeEYyS3kxd29GSFJnZy10SkxfbmRCZDRjaGYxZzlxVVNXS1QwZWhLcjh1dTNOZ0Fnd2ZFTG5RZ0VmSWNPMVFMcHhMUHdkemQxWllpY0hjb0dCZ1E1MDNHTTFJMGhQdw?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 16. SAP S/4HANA移行の「落とし穴」2026 - 日経クロステック
+## 15. SAP、Pigment買収で独占交渉 財務AIを強化 - 디지털투데이
 
-- 公開日時: 2026-12-22 18:39:39 JST
+- 公開日時: 2026-12-23 07:19:00 JST
+- 媒体: 디지털투데이
+- URL: https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3F4SngzZUNjakxTT2dWekxXNW8wOTVBbkg0SmpfeWt5M3VpOTE1S2lBdWJYWHdDOGJCRUJyUmowVGctNjFPR1JXOThUN3Q4Y0JpdzI2OXAwX1BMbVYtd2FhUVBlVXhBOXM1dmRXbVEyMGFlMDFLNjJpVzFSY0R5cU9hMi15RVR0Z1JWUTAtVkFjSzlER0VXM3I0MGFYekM4THVEQ1pB?oc=5
+- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+
+## 16. SAP S/4HANAが初の半数超え 継続派は第三者保守への移管増加 - 日経クロステック
+
+- 公開日時: 2026-12-23 07:00:00 JST
+- 媒体: 日経クロステック
+- URL: https://news.google.com/rss/articles/CBMickFVX3lxTFBpRHowUV9NNDlrenJkak56QUpTeEJKMVBfOEpRU0UyUDZDaEw4QU9zeHVIWE00c3Bnbi14eU9JaVFGZDQwWi0tNlJBUWpUY0tWR3RDdEVNR09fdWhEd2JObDBPQVV4XzJMWFdUSUx6WTRjQQ?oc=5
+- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+
+## 17. SAP sets out to boost AI capabilities with Pigment acquisition - Yahoo Finance
+
+- 公開日時: 2026-12-23 05:01:46 JST
+- 媒体: Yahoo Finance
+- URL: https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWFJVW96dnJwVXFOMnpraHR5S21YMVRPLTZHMC1CTndqd211Y0FISjdBVEQzb3lYVHFqakNUOFJ4cU5SUXJxZ1BZVHVFdUVhYzFvd2tiWU1CRmdUMjJjSVk3cVlyRjI3alZqXzFVUF9zYUllVlE3dUJYNzJ2NHJJdDBkLUxSM1lQSmJ0Q2l0ODhhVkRMN0JtQjB3?oc=5
+- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+
+## 18. SAP agrees to buy Pigment for $3 billion - Axios
+
+- 公開日時: 2026-12-23 05:01:30 JST
+- 媒体: Axios
+- URL: https://news.google.com/rss/articles/CBMiXEFVX3lxTE10d2pteU9USmFuQ3Q1NmF3dGQxX2Z1STNfYjdCTDM3TnRtUENxODQ5SWZJNjdxaU0zY0FOcVhvX0lxNnR1RHRJSG1lYzZ4TUdHa3E2WFlORnVHdVd4?oc=5
+- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+
+## 19. SAP Agrees to Acquire Pigment in Planning Software Deal - GuruFocus
+
+- 公開日時: 2026-12-23 04:33:27 JST
+- 媒体: GuruFocus
+- URL: https://news.google.com/rss/articles/CBMimgFBVV95cUxPdnoxS3A2Z0Y3ZE04NElhTU9ZYWFEd0pJLVdwWUhIZzg0dl93OW1NQmZCRHZjN29NLWJlWi1vMWNaOWlTZVY3bXI1ekVXQVFKcU1ueDFxUEtHLXQ0SVUxRTNHTzNUeExnSExHZlpOVEs0NnFEeUN1ZGxoUWYwSlFaQjlOVEJDS2tMWnd1MENLMGlJeGxKMXhHclNn?oc=5
+- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+
+## 20. SAP Plans To Acquire Pigment And Its AI-Native Enterprise Planning Platform - CRN
+
+- 公開日時: 2026-12-23 02:29:00 JST
+- 媒体: CRN
+- URL: https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFIZWFQTTVZbjJmaW5uVHJrN290b3Vldm05cFI4ZS1BMElXb00tdi1zTFduY0FUdFdyS1RrUE9TT3JBUlJ6cjJRRlJxeGw2a29NZG5PbEVZQ3paNEU4Z3ZUbnZQNHdLR3ZTTDY0cXJFWnJiNE1uUW84Qm5sUXplekl2UVdMMmlkN3Z1bzQ1MUN3aHRLWDZmbFdMTm5sYnZGeFZYRWpCZnhlU0V3cmEtdXRORXI?oc=5
+- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+
+## 21. SAP、パリ発のAI計画プラットフォームPigment買収で交渉 取引評価額は約30億ユーロと報道 - BigGo ファイナンス
+
+- 公開日時: 2026-12-23 02:05:00 JST
+- 媒体: BigGo ファイナンス
+- URL: https://news.google.com/rss/articles/CBMidEFVX3lxTFByVW41VVB5OWpvQUlfQldtbkk4bEc4YnNMMUN3VnVvWnp5TjduWTk5ODdzOWNiY0NpanpmQjJWR3hjaUNRdWlsdE82NWoyNk05VUtZSDR5dkp4VEYtMFo5N1EwRHVZd2F5QUliemQyWXlzdVJz?oc=5
+- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+
+## 22. SAP in Talks to Acquire Paris-Based AI Planning Platform Pigment in Deal Valued at About €3 Billion - BigGo Finance
+
+- 公開日時: 2026-12-23 02:05:00 JST
+- 媒体: BigGo Finance
+- URL: https://news.google.com/rss/articles/CBMidkFVX3lxTE9HNHV0UldYd3VhajlYQmdHM3R1Zk0xTFRoTXU0TF9fTjZPaXB6OUlIV3Z0dTNKa2ZvZTFmVzl1Rjd3OE1CR0pIU0I5OVJFeWJFY19CaEdwbXFRWUw2R05DOHJWblRZelJTRHVYalU3ZFJmeGc2WHc?oc=5
+- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+
+## 23. SAP S/4HANA移行の「落とし穴」2026 - 日経クロステック
+
+- 公開日時: 2026-12-23 01:40:06 JST
 - 媒体: 日経クロステック
 - URL: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YN2s3SDF0aG8xRlZsaWs4MndzOW83U0tBOEVzRGR1WTRfQ014eENFWVdDQ1FiZVRIeEJwM2x0UnpLV202ZTNZcjRwaFhMU0xmQUxWd2FJU2l4YS1FS21z?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 17. SAP Enters Exclusive Talks to Buy AI Startup Pigment - The Defiant
+## 24. SAP targets $3bn Pigment acquisition to accelerate AI ambitions, JPMorgan Upgrades Rating - Tekedia
 
-- 公開日時: 2026-12-22 18:20:18 JST
-- 媒体: The Defiant
-- URL: https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0ZfM0dNUFZHSkhRZWJwdXI1VjVWOXFSZjdNaG9WbGR6VFM0WWlRWnVab0dKSjUyYWQ3RlA0Zk14dUlHMUJ1QkEyLXJQVDNYODB6b3c2RHV0RlRjZXNPcjJYSHdsUW1Eek9QMlRPMWRYT3l4Tkl5bnVuM1oxcWQzUzd6RlUwV2xJZ0hfbmxCYw?oc=5
+- 公開日時: 2026-12-23 01:20:14 JST
+- 媒体: Tekedia
+- URL: https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1lXTW9RR2xCLTk5QXczbkxfd3ZMdkRraFA2S083TXR2ZmFiaWtzQ3hoVjRwMVI5c1FkaTRqb1F1MkFvc1NBdnQzTXBzRmw1a185U0RoRGhpYkxMY3ZPNW0tMnBkUEdfWVlBTmJ3ODRXQVlaaVI4QXc5Tk5lbVg3aV9XRzE1RVpDLXpoRWdwbEt4MWlGLWlLMGZOQnRBZ2wwUzhyWTRwX2xhb1ljeW9JbVVR?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 18. SAP enters exclusive talks to buy AI business-planning company Pigment - Superpower Daily
+## 25. SAP acquires Paris AI startup Pigment for a reported $3bn - IT Europa
 
-- 公開日時: 2026-12-22 17:47:03 JST
-- 媒体: Superpower Daily
-- URL: https://news.google.com/rss/articles/CBMipwFBVV95cUxQT0hWYUZOdUt5RGNpS1BRTWpILVBPM3pBbjFrZFNkSGxHNE9zSlFTSl9VNG9TZEpPZ19WbzJhdUIxUEdfWnNmRUpDVm1fNmRVT1NJQUNZQTItLXc5ZEVYVTNlMjk5YVVpQ1pBWG4tWElPaDdtZVJ1bDdTYlE2Sl9BakhaRGdvbzlWdDBNcVJja0FvU0hranBEVWUwckhzYmpIMzFrZFBXUQ?oc=5
+- 公開日時: 2026-12-23 01:19:34 JST
+- 媒体: IT Europa
+- URL: https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTVJWTNZcDk5WlR1ZXZEZ2F3bVBTd3duaEg3WXU2dnVtR3VualozVk9SS1lUSTBNdjJkUjJqNmM4c1plZHF5cmtfVnEtZG1BUFJyRWJrY0Z4dHU0MlJWUWwtMWdhazRkRVlVa0lYRnZrSFU2OHNHbjRWUHFNcDFaWjlDNkJLN1k?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 
-## 19. SAP enters exclusive talks to acquire Pigment - grafa.com
+## 26. SAP to acquire autonomous business planning startup Pigment - SiliconANGLE
 
-- 公開日時: 2026-12-22 17:33:46 JST
-- 媒体: grafa.com
-- URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxORVRLM2N1ejIzb2hKVUtRRGhKc05wVm5DS0R1VzM4dkwwRkR2UXVDUGlWUmI2ekJpUG1JekdMX2Ezb3JHMEZTYkQwTnBJZHdmbllhSnNZLTVCRTVneUdWRmRIWnlpdEhUSFluZTA0akdSaGN6RE9LV2s2NDh4RVFNVTRobzJWVVdFNUJxT2tQWjJhUQ?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 20. SAP (SAP) to Acquire AI Planning Software Firm Pigment - GuruFocus
-
-- 公開日時: 2026-12-22 17:30:32 JST
-- 媒体: GuruFocus
-- URL: https://news.google.com/rss/articles/CBMilgFBVV95cUxOV3J5cXBDLUVYRFdLRkJacThmY1ZsSVNUeWt1S3hpc2xGZnZfWWNadmdvS3FuajFjdVpMaU9RdFFxWE5xbnpnZ09iOE1MOHBMdk02Y1VrYVJJTEkzajlfV29LaktIOEMxLU9PRVg5aVZuZm5PYmlfOXJhdGZ1NDkyQktiQ0hkT3R6SXo0bHdEMC1pWlowdnc?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 21. SAP、AI計画ソフトウェア企業Pigmentの買収に向け独占交渉入り - Unite.AI
-
-- 公開日時: 2026-12-22 17:20:05 JST
-- 媒体: Unite.AI
-- URL: https://news.google.com/rss/articles/CBMilAFBVV95cUxQd0FDNlNuOW9CLS1UWDJtSlhsTzNkYzh3V2lDWmF2WGdnQTBidVdncF8wWjllQ2d0VVR2Ynhla3ZRZVdZSHpzd09FLUdnRm1RTlFDbnp3MGVObXF0UjA1YkVleU1ROHduWTRjR2FDU282QU5BVHQ0d01BUl9hVTAtZERscWYwbDVJc2tJSUhPSnMzN2o0?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 22. SAPがAIプランニング企業ピグメントの買収交渉に入る - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース
-
-- 公開日時: 2026-12-22 17:20:00 JST
-- 媒体: Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース
-- URL: https://news.google.com/rss/articles/CBMid0FVX3lxTE9XbDhGU2RXTkdHRGliTmY5dUJnQkJaeDhsa3ZRa2JGMUdwQm5FOTBLRHBCSGFicGJRTTFMU1BUMUdJV1IwX0VzZmFXRDQxN3ZPUjlnUC01aXBlYnUxOVViMzEwcUVLTHp4YmtsZGpOTGJvdklJSGhB?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 23. SAP In Exclusive Talks To Buy AI-native Platform Pigment For Undisclosed Terms - Nasdaq
-
-- 公開日時: 2026-12-22 17:06:00 JST
-- 媒体: Nasdaq
-- URL: https://news.google.com/rss/articles/CBMiogFBVV95cUxNOE5KbVZoU1VGR3Uxc1hNQ3MtdjBrWFNPRU5xR24yR3RHa2docGxIQnExVHBjeFFwSmJnTGloZDFiUDItczVjeEJhWGxnS2pwMnpic0d1NjJsSHFmZ3VrSUxhSkdUeWIzU2FCeHpqR3dTSmcxMlhZXzctLWlxS0MxOW5ZWEllWmpSZEV2UEFLY0g4TEdqMG84WFhRblVoSGEySWc?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 24. SAP、AIプランニング新興企業Pigmentの買収で独占交渉入り - BigGo ファイナンス
-
-- 公開日時: 2026-12-22 17:05:00 JST
-- 媒体: BigGo ファイナンス
-- URL: https://news.google.com/rss/articles/CBMidEFVX3lxTE9CTWQ4WnVWWmMwQy0tYm9pZWhRYVc5dEpqc1dGUUFfSjlFTm1aRWtmcEJSa2pOOFBkU2VLSjRtak1sSTNUam5hTTdqMXRwWlZkb2RONFgyLUx0T3JHbThiUWIxMHlqcGx3OUFoVGFlNy15ZFJW?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 25. SAP in Exclusive Talks to Buy AI Planning Startup Pigment - BigGo Finance
-
-- 公開日時: 2026-12-22 17:05:00 JST
-- 媒体: BigGo Finance
-- URL: https://news.google.com/rss/articles/CBMidkFVX3lxTE5Kd0FCTXd2Zk5VeW9BT0RHU2EzQXBqQTR3Vlo4ZDY3TTJDZzROV24wZTRSUEVxZVNSbWZQMnNmRnZsSUJqNnZoMlRNeDdLekgtNkdoQ1VKNUFJUUUtYjQ3U2xkYlpJdXpHaHJ6Q3dhbXI1U1EzMmc?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 26. SAP Acquires AI Startup Pigment in Enterprise Planning Push - The Tech Buzz
-
-- 公開日時: 2026-12-22 16:59:01 JST
-- 媒体: The Tech Buzz
-- URL: https://news.google.com/rss/articles/CBMilwFBVV95cUxQLW5Hei1DdTJRQUhQZXo3dWY0OFZ2WGtrMUY2NXRJVWVMNVlUOVV3YS05TFgzWUxVNHZ3X3dmQk9fUjhRbnRQXzBxM1hYY0k1TnNxMDltYXBSU2VXT1BYTkhtWTBlWmZIejJmRFo5SFlUQ0VvNDZFZFRlNnpzc2VLLXVmNTdXa285Q2pldVNlTzlNZHVlV1hN?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 27. SAP in talks to acquire AI startup Pigment — CNBC - UA.NEWS
-
-- 公開日時: 2026-12-22 16:56:17 JST
-- 媒体: UA.NEWS
-- URL: https://news.google.com/rss/articles/CBMilgFBVV95cUxOX2w2SFc1aWNLa01TRDRuMG9XTS1PLVVNa0lZT1JTOGEzN0hOcUZFc0hrdzRyWFdBbGxJUnNPaEd5OTZXYXBmOEVwd3FIUTdpWGsxZFcxbThaS1JnamI1ZXNIaHBNa2pkRWtjMUZHZkFjQWhDdDlLb0VHUVdOV1N2R2xueUx5NzhYbXBxRnY3azFxUUZfeFE?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 28. SAP enters exclusive talks to buy AI planning platform Pigment - MLQ.ai
-
-- 公開日時: 2026-12-22 16:53:56 JST
-- 媒体: MLQ.ai
-- URL: https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVExQk9YRkM1UGFYdVZVUVEyYXVFaURoaEtpRjhCWDRrSE45bW5NWmx2WWlva0xlS0poUS12OFg0M1FDQWRsQUxaeld0NTNoVUdURHI2XzFndkpkY01TeGRQNjRBSUo1cVpYMVlKeVYzVFRSU1BiQnByQi1nX3FMRk9GVHZGMFhoa0R3UTM1eGRrVzRvNHR3LW9XV2J6VDA?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 29. SAP enters exclusive talks to acquire AI planning software firm Pigment - TradingView
-
-- 公開日時: 2026-12-22 16:34:00 JST
-- 媒体: TradingView
-- URL: https://news.google.com/rss/articles/CBMizwFBVV95cUxQUFVSNW5BT1ozazZaQjk5SjQtSDJkX04tSS1HdzBfZlNaMWpjaXFxY0YzZzcxQmdzdTBQd21ReDVFQnhRcnBjMmRZNVRvVkotSjh3d3BUUnMyczY5Y3VadzZZQjBiQ0ZTblVvMUdKSVF6M1N6SkNsTVEwenFUb0V6UWhDYWFrelRiWkItSHJtV3VtRXlab1dMbDFrZzRvVlNwVC01bGl5UjdyMHIzMk1aOFY2QS1yZjdGLXZlZ3d6WGlRTFJILWFDaG5Fd3BEbGM?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 30. SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion - CNBC
-
-- 公開日時: 2026-12-22 16:30:01 JST
-- 媒体: CNBC
-- URL: https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlLWDROWmNlTEVmQWxiUVVUZl9sT1E1TlFEc002VzRrOGl5NmlvUlYtTXZmYVV0THBYenJIb3p1VjBKdmVFTE1fZEhQZ081b3N0b2ZWb3NlcUN6TlNjSk5oMWdGZzNpQWt5U3Nsekg5b2xSX25BVEZBS2owbTdTVks0by1tMnFkWkhBd1A3cVNEVlM0clHSAZsBQVVfeXFMTXBnVTM5WW1Sbk8wS2JEb083bGsyRXBzWE4yM2VRMkhTZWZ6ODdpbkg2NUxhU3BDVVY0MWpYd3RmeGJoVGxBNHNpR2FIX01wNFZ6N1Y3Q2I5ZFBDY2VZWWlweFhLRUdKVTBJUTdROHd0Z0FjVlIxWXpRY20xblo4VFNoWHpuNGtEVlB5Sy0zdHJXUnotVTZyRUx5Skk?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 31. Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning
-
-- 公開日時: 2026-12-22 16:30:00 JST
-- 媒体: news.sap.com
-- URL: https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 32. SAP Enters Exclusive Talks to Acquire Pigment - StockTitan
-
-- 公開日時: 2026-12-22 16:30:00 JST
-- 媒体: StockTitan
-- URL: https://news.google.com/rss/articles/CBMivAFBVV95cUxPTVNQREFDZ2FZemNreXM1bk5ValpNbmMyZVJ1YWhxMFFwVmNfZ3A1bXJtNVNPZUl2cGdsa281M2xFcFp3S1hiaTNUT0g1ZEpRS2lmNVBfM3Z2Y3J2ako5eTNFU1V2VWpaQUhEVnZNbkpVWVR2OURleHNkU3BQTGtXZUlZWi0xNTlqek9SbGFrTG9aZkI4UTRjaTZ4bl8wM01BMkp6S19YbXNZTzZ2UV9lbmozaFFkdjhDOXBDNA?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 33. NEC buys SAP specialist A5E to deepen its enterprise tech reach - Dealroom
-
-- 公開日時: 2026-12-22 13:53:29 JST
-- 媒体: Dealroom
-- URL: https://news.google.com/rss/articles/CBMingFBVV95cUxQczZpX3dacVo5N2ZsUHFDU1dybDVOQ29kT0o0VGR1MGdBQVloZjYya2huZ1pOWkkwbmt3ZmROSUlWbjhaa21EdzRoY1U1Rm9ydmxRVkN1OEItSEZJb0JfamlPNHA3T3V6eGZnZ3NIQWpKTlM2ZGJBTW44cjBId1dTUXpkX2thblduZ1ZtN2ZMNUExNUZHWGNic00wZms3UQ?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 34. NEC Software Solutions India completes acquisition of A5E Consulting to enhance SAP Services and Digital Solutions Portfolio - Yahoo Finance
-
-- 公開日時: 2026-12-22 13:33:00 JST
-- 媒体: Yahoo Finance
-- URL: https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTh6VmtxZm4wbl94UGJGLUNNSU5vNElkN2JSN1JQb0ZlN3dELU8tREtxLW1EaUdJdVNZWnlCYkk0QVBqTVVRNUdpZHFHVWxBaUM4cktNdGpYZ2dHdHlBMWl6cjNpZnhUNzUzMG1TcnNLckl4cm9taHV3bmtwU3cwUFJaNTVvLXFFZzlyZWRWcUlEQ2xIQkRtYnY3TDJ2bW85?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 35. The business decisions behind SAP transformation - DXC Technology
-
-- 公開日時: 2026-12-22 13:24:17 JST
-- 媒体: DXC Technology
-- URL: https://news.google.com/rss/articles/CBMilAFBVV95cUxOclc0WFNFZ1U3YjlNdU9QbmJtNlRQcmc3MjdpOWNaQ1dVeE5XbG1nbWR4V05VUW42c2RGZFEwZWpTdFp3WTFpQ1k4WGRTU1Fpb1NPRFFqRGZYcVRBbDdTYXFwazZlcGd4aEdSVFRxMlF2bU9xTzBNMThsMmJhTmlSQ1hNd2xuSDNKTVVjS1RVWFFjWTBK?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 36. SAP’s Free AI Agent Certification: Claim Your Voucher by Dec. 31 - eWeek
-
-- 公開日時: 2026-12-22 09:01:26 JST
-- 媒体: eWeek
-- URL: https://news.google.com/rss/articles/CBMidEFVX3lxTE9yMVF4QjBqcFNQT1A3TUFYVFNrSTVldUxxZldST29vUWxjOWRtaW1MRE5GYk42T180VDI4a01WU19ST014eC1RNUFIYVcxdEZqRVhXb2hQTlc0N1ZNVUdkNHRFMXRWMWJZRlR3UU5KcnlkLWk2?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 37. あなたのSAPは大丈夫？ 約20年の歴史に埋もれた「技術的負債」の正体 - ITmedia
-
-- 公開日時: 2026-12-22 05:00:00 JST
-- 媒体: ITmedia
-- URL: https://news.google.com/rss/articles/CBMickFVX3lxTE5MOFcxSW1kRU1ZVVdENldwYmM4RDFiaksyRUlJUjRXNWNQNncxSHBYNXZRbHdValB0bnZNdFczd3liaTVnMV9sdkhaWndrWWQ3VzNMeHZOTkNRMXREU0JnS0FCbS1RdmcxMU94cHhrVTBfZw?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 38. SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says - TradingView
-
-- 公開日時: 2026-12-22 03:42:09 JST
-- 媒体: TradingView
-- URL: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLU5PSE1FZjJSM3UwcGpnY21xR2xuOXFjSC0xbHNCVS13WFFSRWtITlpiTW1HaERKVUtFNUxkVklrdlpQTlY1QzhoYVQweFBWQTR6OEhiRkEzYlRrdVpjVGtYYllIM2tUTkZIWjk4NW5CVTdRZE16NDUxNGo2QmNkWXBwVjF6WlBZcVF6N1RfRVo3Q0p2bUxzQnF4TUpNTEJtSk81aXBPUU1PWkR6UmNfazFFMnpqOTg5LWg5d01UYjRuWkxEMzNENk80SHc3LThqSkQ5Qk8wYld2QUhZaUE?oc=5
-- 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-
-## 39. 武田薬品、SAP S/4HANAを活用してデジタルトランスフォーメーションを推進 - SAP News Center
-
-- 公開日時: 2026-12-22 02:00:57 JST
-- 媒体: SAP News Center
-- URL: https://news.google.com/rss/articles/CBMikAFBVV95cUxNR01ObExrUXpadXhidTJrV201blVHYXc3cWQ3OUFnWGdpUDlVUU05WTgxdXhPbGFHeEZEd1lFcE82M1gxSktCU1JlajJtenl1aW42Y0twbTFwM29QWXBkRU5vNnFMVks2UW1wWjB0VXU4NWFxd2U4US1CcXI5TU9YUFVNNGRRUmZXN0ItSDRUMG0?oc=5
+- 公開日時: 2026-12-23 01:15:00 JST
+- 媒体: SiliconANGLE
+- URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFU4ZmFfRWpOWS02X3FIaGFVSWZmT3prNzlhUEsybnJTOXVQeWNSVlYydldsMy10QVRQd2hMb0xTNjNFdHBPcUdfX1NBcF9LRUpSUGdrRzE5M1B3d2N2aklEU0RPV0hzZzRSZDBja0ktQmhpTHhtYWNxd3VHaDhPUWhiMWVEUHdmTjNEcWxnaUNWYUJMN0lxRVpqM3A?oc=5
 - 日本語要約: 要約生成エラー: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
